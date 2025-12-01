@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alishba Tayyab - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Alishba Tayyab</h1>
+    <p>Computer Science Student | Frontend Developer | Data Analyst Learner</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#profile">Profile</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#languages">Languages</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Profile Section -->
+  <section class="section" id="profile">
+    <h2>Profile</h2>
+    <p>
+      I am a Computer Science student at Air University, Islamabad. I aim to contribute positively in a role where my analytical, management, and decision‑making skills are valued.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <span class="skill">Front-End Development</span>
+      <span class="skill">WordPress Development</span>
+      <span class="skill">Elementor</span>
+      <span class="skill">C++</span>
+      <span class="skill">Data Structures</span>
+      <span class="skill">MS Office</span>
+      <span class="skill">Editing</span>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section" id="education">
+    <h2>Education</h2>
+    <ul class="edu-list">
+      <li><strong>Air University, Islamabad</strong> — BS Computer Science</li>
+      <li><strong>Fauji Foundation College for Girls (2022)</strong> — FSC Pre‑Engineering (953/1100)</li>
+      <li><strong>Matric (Computer Science)</strong> — 1049/1100</li>
+    </ul>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <h2>Projects & Experience</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <img src="images/Martex.jpeg" alt="Martex">
+        <h3>Martex</h3>
+        <p>WordPress website built with Elementor.Corporate/business website 
+            with a clean design, responsive layout, and modern WordPress features.</p>
+      </div>
+      <div class="project-card">
+        <img src="images/Shirt.jpeg" alt="Shirt">
+        <h3>Shirt</h3>
+        <p>E-commerce website for selling apparel,
+             featuring product pages, shopping cart, and easy navigation.</p>
+      </div>
+      <div class="project-card">
+        <img src="images/Evento.jpeg" alt="Evento">
+        <h3>Evento</h3>
+        <p>Event management website built on WordPress with Elementor,
+             showcasing services and upcoming events.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hobbies Section -->
+  <section class="section" id="hobbies">
+    <h2>Hobbies</h2>
+    <ul class="hobby-list">
+      <li>Cooking</li>
+      <li>Reading Books</li>
+      <li>Sports</li>
+      <li>Hiking</li>
+    </ul>
+  </section>
+
+  <!-- Languages Section -->
+  <section class="section" id="languages">
+    <h2>Languages</h2>
+    <ul class="lang-list">
+      <li>English</li>
+      <li>Urdu</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:alishbatayyab786@gmail.com">alishbatayyab786@gmail.com</a></p>
+    <p>Phone: <a href="tel:+923462803399">+92 346 2803399</a></p>
+    <p>Location: Ghouri Town Phase 7</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Alishba Tayyab — Portfolio Website</p>
+  </footer>
+
+  <!-- Smooth Scroll Script -->
+  <script>
+    const links = document.querySelectorAll('nav a');
+    links.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
